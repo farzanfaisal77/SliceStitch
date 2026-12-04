@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two image blocks with a dashed "removed slice" gap in between. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- top block -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30 h40 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-40 a4,4 0 0 1 -4,-4 v-12 a4,4 0 0 1 4,-4 z" />
+    <!-- bottom block -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,58 h40 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-40 a4,4 0 0 1 -4,-4 v-12 a4,4 0 0 1 4,-4 z" />
+    <!-- dashed cut marks in the removed gap -->
+    <path android:fillColor="#223059" android:pathData="M34,52 h6 v4 h-6 z" />
+    <path android:fillColor="#223059" android:pathData="M46,52 h6 v4 h-6 z" />
+    <path android:fillColor="#223059" android:pathData="M58,52 h6 v4 h-6 z" />
+    <path android:fillColor="#223059" android:pathData="M70,52 h6 v4 h-6 z" />
+</vector>
